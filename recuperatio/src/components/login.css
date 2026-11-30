@@ -1,0 +1,77 @@
+/* Centra el login en toda la pantalla y apila los elementos en columna */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: 10px;
+  max-width: 340px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #FAF6F2;
+  color: #4A3525;
+}
+
+.login-container h2 {
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+
+.login-container label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #4A3525;
+}
+
+.login-container input {
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #4A3525;
+  background-color: #EFE6DC;
+  border: 2px solid #C8B6A6;
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Estado :focus bien visible al hacer clic o navegar con Tab */
+.login-container input:focus {
+  outline: none;
+  border-color: #A47148;
+  box-shadow: 0 0 0 3px rgba(164, 113, 72, 0.35);
+}
+
+.login-container button {
+  margin-top: 8px;
+  padding: 11px 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #FAF6F2;
+  background-color: #A47148;
+  border: 2px solid #A47148;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.login-container button:hover {
+  background-color: #8B5E3A;
+  border-color: #8B5E3A;
+}
+
+.login-container button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(74, 53, 37, 0.45);
+}
+
+/* Mensaje de error con color que se distingue claramente */
+.login-error {
+  margin: 6px 0 0 0;
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #C92A2A;
+  background-color: #FFE3E3;
+  border-left: 4px solid #C92A2A;
+  border-radius: 6px;
+}
