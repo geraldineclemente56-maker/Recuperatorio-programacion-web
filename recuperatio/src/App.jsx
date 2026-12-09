@@ -4,6 +4,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import { Login } from './components/Login'
 import './App.css'
+import { useEffect } from 'react'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -12,6 +13,14 @@ function App() {
   function handleLogin(usuario) {
     setUsuarioLogueado(usuario)
   }
+
+  function manejarClick() {
+    setCount(count + 1 )
+  }
+
+  useEffect(() => {
+    console.log("hola geral")
+  },[])
 
   return (
     <>
@@ -41,7 +50,7 @@ function App() {
         <button
           type="button"
           className="counter"
-          onClick={() => setCount((count) => count + 1)}
+          onClick={manejarClick}
         >
           Count is {count}
         </button>
