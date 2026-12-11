@@ -24,8 +24,8 @@ export default function GrillaJuegos() {
     <>
       <p>hola</p>
       {juegos.map((juego, index) => (
-        <TarjetaJuego />
-      )}
+        <TarjetaJuego juego={juego}/>
+      ))}
     </>
   )
 }
