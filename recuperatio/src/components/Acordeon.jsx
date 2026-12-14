@@ -5,15 +5,16 @@ export default function Acordeon(props) {
 
      const [mostrar, setMostrar] = useState(false)
 
-     function titulo(){
+     function mostrarTitulo(){
 
-        setMostrar(mostrar)
+        setMostrar(!mostrar)
      }
+     
     
     return(
         <>
-        <button onClick={titulo}>Titulo</button>
-       
+        <button onClick={mostrarTitulo}>Titulo</button>
+         {mostrar === false ? "<" : ">"};
         <p>elemento a aparecer</p> 
         </>
         

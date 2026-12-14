@@ -7,6 +7,9 @@ import './App.css'
 import { useEffect } from 'react'
 import GrillaJuegos from './components/ GrillaJuegos'
 import Contador from './components/Contador'
+import Acordeon from './components/Acordeon'
+import Buscador from './components/Buscador'
+import Intregrador from './components/Intregrador'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -45,7 +48,9 @@ function App() {
       </section>
       */}
       <Contador/>
-
+      <Acordeon/>
+      <Buscador/>
+      <Intregrador/>
     </>
   )
 }
