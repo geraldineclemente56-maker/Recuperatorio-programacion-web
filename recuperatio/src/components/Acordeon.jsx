@@ -7,7 +7,7 @@ export default function Acordeon(props) {
 
      function titulo(){
 
-        true
+        setMostrar(mostrar)
      }
     
     return(
